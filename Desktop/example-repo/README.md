@@ -1,8 +1,6 @@
-git init
+\# Example Repo
 
-git add README.md
+This project is a collection of my early Python scripts. 
 
-git commit -m "Initial commit"
-
-git branch -M main
+The code demonstrates basic functions and how to push files to GitHub.
 
